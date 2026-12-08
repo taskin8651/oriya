@@ -9,7 +9,7 @@
 
    
 
-    $categories = Category::all();
+    $categories = Category::take(12)->get();
     $breakingNews = BreakingNews::where('status','active')->latest()->get();
     $Banners = Ad::where('type', 'Banner')->where('status', 'active')->latest()->get();
      // Header logo
